@@ -1,0 +1,6 @@
+{
+  "name": "소리결 — 8단계 영어 발음 연구소",
+  "description": "발음 기호 입문(0단계)부터 자음 대조, 강세·장단·묵음, 연음, T 변신, 동화 현상, 모음 약화·탈락, 구어체 축약형, 핵심 구동사(8단계)까지 원어민 발음 청취·녹음 비교·퀴즈로 마스터하는 인터랙티브 영어 발음 학습 앱입니다.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

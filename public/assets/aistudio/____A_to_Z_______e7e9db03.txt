@@ -1,0 +1,98 @@
+======================================================================
+           ★ 알파벳 A to Z 발음 연습 (대표 발음) ★
+======================================================================
+
+[A] 단모음 /æ/ (입을 크게 벌리는 '애')
+    - apple  /ˈæpl/         - ant    /ænt/          - bag    /bæɡ/          - cat    /kæt/
+    장모음 /eɪ/ (알파벳 이름 소리 '에이')
+    - cake   /keɪk/         - name   /neɪm/         - baby   /ˈbeɪbi/       - lake   /leɪk/
+
+[B] 유성 폐쇄음 /b/ (두 입술을 붙였다 떼며 성대를 울리는 'ㅂ')
+    - boy    /bɔɪ/          - banana /ˈbænænə/      - bed    /bed/          - book   /bʊk/
+
+[C] 무성 폐쇄음 /k/ (목뒤를 막았다가 터뜨리는 '크')
+    - cat    /kæt/          - car    /kɑːr/         - cup    /kʌp/          - cake   /keɪk/
+    무성 마찰음 /s/ (e, i, y 앞에서 나는 날카로운 '스')
+    - city   /ˈsɪti/        - center /ˈsentər/      - ice    /aɪs/          - cycle  /ˈsaɪkl/
+
+[D] 유성 폐쇄음 /d/ (혀끝을 윗니 뒤 잇몸에 붙였다 떼는 'ㄷ')
+    - dog    /dɔːɡ/         - desk   /desk/         - dad    /dæd/          - door   /dɔːr/
+
+[E] 단모음 /e/ (입을 옆으로 살짝 벌리는 '에')
+    - egg    /eɡ/           - bed    /bed/          - desk   /desk/         - pen    /pen/
+    장모음 /iː/ (입꼬리를 당기며 길게 '이-')
+    - he     /hiː/          - me     /miː/          - tree   /triː/         - green  /ɡriː/
+
+[F] ★무성 마찰음 /f/ (윗니로 아랫입술을 가볍게 누르고 바람만 '프')
+    - fan    /fæn/          - fish   /fɪʃ/          - fox    /fɑːks/        - foot   /fʊt/
+
+[G] 유성 폐쇄음 /ɡ/ (목젖 근처를 막았다가 터뜨리는 '그')
+    - go     /ɡoʊ/          - game   /ɡeɪm/         - girl   /ɡɜːrl/        - good   /ɡʊd/
+    파찰음 /dʒ/ (e, i, y 앞에서 입술을 내밀고 무겁게 '쥐')
+    - gem    /dʒem/         - giant  /ˈdʒaɪənt/     - cage   /keɪdʒ/        - gym    /dʒɪm/
+
+[H] 무성 마찰음 /h/ (목구멍 깊은 곳에서 나오는 한숨 소리 '흐')
+    - hot    /hɑːt/         - hand   /hænd/         - hat    /hæt/          - home   /hoʊm/
+
+[I] 단모음 /ɪ/ (턱에 힘을 빼고 '이'와 '에'의 중간 소리)
+    - ink    /ɪŋk/          - sit    /sɪt/          - pig    /pɪɡ/          - pin    /pɪn/
+    이중모음 /aɪ/ (알파벳 이름 소리 '아이')
+    - kite   /kaɪt/         - ice    /aɪs/          - time   /taɪm/         - night  /naɪt/
+
+[J] ★파찰음 /dʒ/ (입술을 앞으로 동그랗게 마중 내밀며 '쥐')
+    - jet    /dʒet/         - juice  /dʒuːs/        - job    /dʒɑːb/        - jump   /dʒʌmp/
+
+[K] 무성 폐쇄음 /k/ (성대 울림 없이 입안에서만 강하게 터지는 '크')
+    - king   /kɪŋ/          - key    /kiː/          - kick   /kɪk/          - kite   /kaɪt/
+
+[L] ★유음 /l/ (혀끝을 윗니 안쪽 잇몸에 대고 '을-' 하면서 '러')
+    - lion   /ˈlaɪən/       - lemon  /ˈlemən/       - leg    /leɡ/          - lamp   /læmp/
+
+[M] 비음 /m/ (입술을 완전히 닫고 코로 소리를 내는 '므')
+    - mom    /mɑːm/         - milk   /mɪlk/         - map    /mæp/          - moon   /muːn/
+
+[N] 비음 /n/ (혀끝을 윗니 뒤 잇몸에 딱 붙이고 코로 내는 '느')
+    - no     /noʊ/          - nest   /nest/         - net    /net/          - nose   /noʊz/
+
+[O] 단모음 /ɑː/ (입을 세로로 크게 벌리는 '아-')
+    - box    /bɑːks/        - hot    /hɑːt/         - dog    /dɔːɡ/         - fox    /bɑːks/
+    이중모음 /oʊ/ (알파벳 이름 소리 '오우')
+    - home   /hoʊm/         - no     /noʊ/          - rope   /roʊp/         - boat   /boʊt/
+
+[P] 무성 폐쇄음 /p/ (입술을 꾹 닫았다가 성대 울림 없이 터뜨리는 '프')
+    - pen    /pen/          - pig    /pɪɡ/          - pan    /pæn/          - pink   /pɪŋk/
+
+[Q] 복합음 /kw/ (입술을 동그랗게 모았다가 펼치며 '쿠워')
+    - queen  /kwiːn/        - quiet  /ˈkwaɪət/      - quick  /kwɪk/         - quiz   /kwɪz/
+
+[R] ★유음 /r/ (입술을 '우' 하고 밀고, 혀를 뒤로 말되 천장에 닿지 않게 '루')
+    - red    /red/          - ring   /rɪŋ/          - run    /rʌn/          - rose   /roʊz/
+
+[S] ★무성 마찰음 /s/ (치아를 맞물리고 날카롭게 바람 빼는 '스')
+    - sun    /sʌn/          - sit    /sɪt/          - sad    /sæd/          - bus    /bʌs/
+
+[T] 무성 폐쇄음 /t/ (혀끝을 윗니 뒤에 댔다가 튕기며 내는 '트')
+    - top    /tɑːp/         - tree   /triː/         - ten    /ten/          - toy    /tɔɪ/
+
+[U] 단모음 /ʌ/ (입을 크게 벌리지 않고 툭 던지듯 '어')
+    - up     /ʌp/           - cup    /kʌp/          - sun    /sʌn/          - bus    /bʌs/
+    장모음/복합음 /juː/ (알파벳 이름 소리 '유-')
+    - cute   /kjuːt/        - use    /juːz/         - music  /ˈmjuːzɪk/     - tube   /tuːb/
+
+[V] ★유성 마찰음 /v/ (F와 입모양은 같고 성대를 진동시키며 '브으~')
+    - van    /væn/          - vase   /veɪs/         - vest   /vest/         - voice  /vɔɪs/
+
+[W] ★반모음 /w/ (입술을 뽀뽀하듯 가장 작고 둥글게 모았다가 푸는 '우워')
+    - water  /ˈwɔːtər/      - wind   /wɪnd/         - window /ˈwɪndoʊ/      - wall   /wɔːl/
+
+[X] 복합음 /ks/ (주로 단어 끝에서 '크스')
+    - fox    /fɑːks/        - box    /bɑːks/        - six    /sɪks/         - taxi   /ˈtæksi/
+    복합음 /ɡz/ (모음 사이에서 유성음화되어 '그즈')
+    - exam   /ɪɡˈzæm/       - exit   /ˈeɡzɪt/       - exact  /ɪɡˈzækt/      - luxury /ˈlʌkʃəri/
+
+[Y] 반모음 /j/ (단독 소리가 아니라 뒤의 모음과 빠르게 합쳐지며 '이')
+    - yes    /jes/          - yellow /ˈjeloʊ/       - you    /juː/          - yard   /jɑːrd/
+
+[Z] ★유성 마찰음 /z/ (S와 입모양은 같고 치아 사이로 벌이 웅웅대듯 '즈으~')
+    - zoo    /zuː/          - zebra  /ˈziːbrə/      - zip    /zɪp/          - zero   /ˈzɪroʊ/
+
